@@ -2,7 +2,7 @@ The setup involves going to the Telnyx Dashboard and obtaining keys and ids to i
 
 ## Adding a Fax Sender
 
-The Fax Sender is the main actor in sending faxes. It is also the identifier as it should be tied with their phone number.   
+The Fax Sender is the main actor in sending faxes. It is also the identifier so it should be tied with a phone number registered to Telnyx.   
 **Note**: The Fax Sender doc can only be accessed by the System Manager or the Fax Sender as it deals with crucial information.
 
 1. Create a new Fax Sender doc.  
